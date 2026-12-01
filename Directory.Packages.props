@@ -16,7 +16,7 @@
     <PackageVersion Include="Avalonia.Skia" Version="$(AvaloniaVersion)" />
     <PackageVersion Include="Avalonia.Themes.Fluent" Version="$(AvaloniaVersion)" />
     <PackageVersion Include="Avalonia" Version="$(AvaloniaVersion)" />
-    <PackageVersion Include="DialogHost.Avalonia" Version="0.12.3" />
+    <PackageVersion Include="DialogHost.Avalonia" Version="0.12.4" />
     <PackageVersion Include="Dock.Avalonia.Themes.Fluent" Version="$(DockAvaloniaVersion)" />
     <PackageVersion Include="Dock.Avalonia" Version="$(DockAvaloniaVersion)" />
     <PackageVersion Include="Dock.Model.Avalonia" Version="$(DockAvaloniaVersion)" />
