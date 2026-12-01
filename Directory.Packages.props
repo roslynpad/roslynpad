@@ -6,9 +6,9 @@
   <PropertyGroup>
     <DotNetVersion>11.0.0</DotNetVersion>
     <RoslynVersion>5.9.0</RoslynVersion>
-    <AvaloniaVersion>12.1.6</AvaloniaVersion>
+    <AvaloniaVersion>12.2.0</AvaloniaVersion>
     <NuGetVersion>7.9.0</NuGetVersion>
-    <DockAvaloniaVersion>12.1.5</DockAvaloniaVersion>
+    <DockAvaloniaVersion>12.2.0</DockAvaloniaVersion>
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="Avalonia.Desktop" Version="$(AvaloniaVersion)" />
