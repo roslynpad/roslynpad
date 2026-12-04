@@ -38,7 +38,8 @@ public sealed class TestApp : Application
 
 internal static class IntellisenseTestHost
 {
-    private static readonly HeadlessUnitTestSession s_session = HeadlessUnitTestSession.StartNew(typeof(TestApp));
+    // The editor container outlives a test and caches fonts; per-test isolation would dispose the FontManager (and its native HarfBuzz fonts) under it.
+    private static readonly HeadlessUnitTestSession s_session = HeadlessUnitTestSession.StartNew(typeof(TestApp), AvaloniaTestIsolationLevel.PerAssembly);
     private static CompositionHost? s_container;
 
     static IntellisenseTestHost()

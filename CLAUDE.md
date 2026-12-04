@@ -76,6 +76,8 @@ dotnet test tests/Morgania.IntellisenseTests   # also: BehaviorTests, Compositio
 
 Requires **.NET 11 SDK** (see `global.json`). Also install .NET 10 for the earliest-supported and netstandard library targets.
 
+Gotcha: after an Avalonia version bump, delete `src/RoslynPad/bin` and `obj` — incremental builds keep the previous version's `libAvaloniaNative.dylib` in the app bundle, and the managed/native mismatch crashes at startup inside `libAvaloniaNative`.
+
 `AnalysisMode=Recommended` + `EnforceCodeStyleInBuild` + `TreatWarningsAsErrors` make every `IDExxxx` style rule a build error. Two non-obvious dependencies:
 
 - `GenerateDocumentationFile=true` is repo-wide only because IDE0005 needs it to run during build; `Directory.Build.targets` keeps the `.xml` out of non-packable output.
