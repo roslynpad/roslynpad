@@ -1,5 +1,6 @@
 ﻿// Copyright (c) Microsoft.  All Rights Reserved.  Licensed under the Apache License, Version 2.0.  See License.txt in the project root for license information.
 
+using System;
 using System.Diagnostics;
 using System.Text;
 
@@ -13,7 +14,7 @@ namespace Microsoft.VisualStudio.Utilities
     ///        ... sb.ToString() ...
     ///        inst.Free();
     /// </summary>
-    public class PooledStringBuilder
+    public class PooledStringBuilder : IDisposable
     {
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Security", "CA2104")]
         public readonly StringBuilder Builder = new StringBuilder();
@@ -90,6 +91,15 @@ namespace Microsoft.VisualStudio.Utilities
             Debug.Assert(builder.Builder.Length == 0);
             return builder;
         }
+
+        public static PooledStringBuilder GetInstance(out StringBuilder builder)
+        {
+            var instance = GetInstance();
+            builder = instance.Builder;
+            return instance;
+        }
+
+        public void Dispose() => Free();
 
         public static implicit operator StringBuilder(PooledStringBuilder obj)
         {

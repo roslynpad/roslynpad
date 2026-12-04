@@ -149,8 +149,6 @@
   <ItemGroup>
     <Compile Remove="../../vendor/roslyn/src/EditorFeatures/Core/SpellCheck/**/*.cs" />
     <Compile Remove="../../vendor/roslyn/src/EditorFeatures/Core/DocumentationComments/CopilotGenerateDocumentationCommentManager.cs" />
-    <Compile Remove="../../vendor/roslyn/src/EditorFeatures/Core/DocumentationComments/CopilotGenerateDocumentationCommentProvider.cs" />
-    <Compile Remove="../../vendor/roslyn/src/EditorFeatures/Core/DocumentationComments/DocumentationCommentSuggestion.cs" />
     <Compile Remove="../../vendor/roslyn/src/EditorFeatures/Core/InlineRename/UI/SmartRename/**/*.cs" />
     <!-- InlineHints adornment layer builds WPF tooltip/mouse UI; the data-tag layer is still compiled -->
     <Compile Remove="../../vendor/roslyn/src/EditorFeatures/Core/InlineHints/InlineHintsTagger.cs" />
@@ -182,9 +180,6 @@
     <PatchedCompile Include="../../vendor/roslyn/src/EditorFeatures/Core/Suggestions/PreviewChanges/PreviewChangesCodeAction.cs"
                     Find="private protected override async Task&lt;ImmutableArray&lt;CodeActionOperation&gt;&gt; GetOperationsCoreAsync"
                     ReplaceWith="public override async Task&lt;ImmutableArray&lt;CodeActionOperation&gt;&gt; GetOperationsCoreAsync" />
-    <PatchedCompile Include="../../vendor/roslyn/src/EditorFeatures/Core/Suggestions/RefineUsingCopilot/RefineUsingCopilotCodeAction.cs"
-                    Find="internal override async Task&lt;bool&gt; TryApplyAsync"
-                    ReplaceWith="public override async Task&lt;bool&gt; TryApplyAsync" />
     <PatchedCompile Include="../../vendor/roslyn/src/LanguageServer/Protocol/Handler/SemanticTokens/SemanticTokensSchema.cs"
                     Find="SemanticTokens.TokenModifiers."
                     ReplaceWith="global::Microsoft.CodeAnalysis.LanguageServer.Handler.SemanticTokens.TokenModifiers." />
