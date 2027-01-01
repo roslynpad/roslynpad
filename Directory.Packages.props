@@ -21,7 +21,7 @@
     <PackageVersion Include="Dock.Avalonia" Version="$(DockAvaloniaVersion)" />
     <PackageVersion Include="Dock.Model.Avalonia" Version="$(DockAvaloniaVersion)" />
     <PackageVersion Include="ICSharpCode.Decompiler" Version="11.3.0.10298" />
-    <PackageVersion Include="IgnoresAccessChecksToGenerator" Version="1.0.0" />
+    <PackageVersion Include="IgnoresAccessChecksToGenerator" Version="2.0.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Features" Version="$(RoslynVersion)" />
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Scripting" Version="$(RoslynVersion)" />
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="$(RoslynVersion)" />
